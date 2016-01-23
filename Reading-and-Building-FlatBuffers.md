@@ -9,3 +9,5 @@ It contains all the logic we needed to write values into a binary array.
 Although those two classes are enough to build and read FlatBuffers I would not recommend using them directly.
 
 In the article Code Generation I will explain how to generate Swift classes out of FlatBuffer Schema. And read and build FlatBuffers through a very comfortable API.
+
+If you are curious how to use FlatBufferBuilder and FlatBufferReader stand alone. Have a look at [FlatBuffers Unit Tests](https://github.com/mzaks/FlatBuffersSwift/blob/master/FlatBuffersSwiftTests/FlatBuffersTests.swift).
