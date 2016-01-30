@@ -69,7 +69,7 @@ Underneath I am breaking it down into logical chunks.
 
 - **7th row** is an Int32 it is the place where 4th row sad we will find the first property of the table. However instead of finding the name we found another indirection. It tells us that we can find the string 8 bytes ahead.
 
-- **8th row** is an Int32 and it actually stores the second property of the table (age = 32)
+- **8th row** is an Int32 and it actually stores the second property of the table (age = 34)
 
 - **9th row** is an Int32 which stores the length of the string "maxim" which was referred on 7th row
 
